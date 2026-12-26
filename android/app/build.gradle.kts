@@ -52,6 +52,11 @@ android {
             isShrinkResources = false
         }
     }
+    lint {
+        checkReleaseBuilds = false
+        abortOnError = false
+    }
+    
 }
 
 kotlin {
@@ -62,7 +67,4 @@ kotlin {
 
 flutter {
     source = "../.."
-lint {
-    checkReleaseBuilds = false
-    abortOnError = false
 }
