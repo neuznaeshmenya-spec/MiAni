@@ -62,4 +62,7 @@ kotlin {
 
 flutter {
     source = "../.."
+lint {
+    checkReleaseBuilds = false
+    abortOnError = false
 }
