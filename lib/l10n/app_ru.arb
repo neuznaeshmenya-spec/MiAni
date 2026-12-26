@@ -1,0 +1,223 @@
+{
+  "@@locale": "ru",
+  "appTitle": "MiAni",
+  "navHome": "Главная",
+  "navSearch": "Поиск",
+  "navLists": "Мои списки",
+  "navSettings": "Настройки",
+  "ongoingsTitle": "Онгоинги сезона",
+  "popularTitle": "Популярное",
+  "retry": "Повторить",
+  "cancel": "Отмена",
+  "save": "Сохранить",
+  "add": "Добавить",
+  "delete": "Удалить",
+  "close": "Закрыть",
+  "done": "Готово",
+  "loading": "Загрузка...",
+  "nothingFound": "Ничего не найдено",
+  "networkError": "Ошибка сети. Проверьте подключение.",
+  "watch": "Смотреть",
+  "continueWatching": "Продолжить: серия {episode}",
+  "@continueWatching": {
+    "placeholders": {
+      "episode": {
+        "type": "int"
+      }
+    }
+  },
+  "episodesCount": "{count} эп.",
+  "@episodesCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ratingOutOfFive": "{score} / 5",
+  "@ratingOutOfFive": {
+    "placeholders": {
+      "score": {
+        "type": "String"
+      }
+    }
+  },
+  "ratingBreakdown": "Оценки по площадкам",
+  "tabOverview": "Обзор",
+  "tabFranchise": "Франшиза",
+  "synopsis": "Описание",
+  "noDescription": "Описание пока отсутствует.",
+  "genres": "Жанры",
+  "statusOngoing": "Онгоинг",
+  "statusReleased": "Вышло",
+  "statusAnons": "Анонс",
+  "statusUnknown": "Неизвестно",
+  "listWatching": "Смотрю",
+  "listPlanToWatch": "В планах",
+  "listCompleted": "Просмотрено",
+  "listOnHold": "Отложено",
+  "listDropped": "Брошено",
+  "listNotWatching": "Не смотрю",
+  "removeFromList": "Убрать из списка",
+  "addedToList": "Добавлено в «{list}»",
+  "@addedToList": {
+    "placeholders": {
+      "list": {
+        "type": "String"
+      }
+    }
+  },
+  "quickAddTitle": "Быстрое добавление",
+  "quickAddHint": "Введите название аниме...",
+  "emptyListTitle": "Здесь пока пусто",
+  "emptyListSubtitle": "Нажмите +, чтобы быстро добавить тайтл",
+  "searchHint": "Поиск по названию...",
+  "searchByFrame": "По кадру",
+  "searchByFrameDesc": "trace.moe • кадр или буфер обмена",
+  "searchByOcr": "Список со скрина",
+  "searchByOcrDesc": "OCR • импорт из Anixart / jut.su",
+  "frameSearchTitle": "Поиск по кадру (trace.moe)",
+  "pickFromGallery": "Выбрать из галереи",
+  "pasteFromClipboard": "Вставить из буфера",
+  "searchingFrame": "Ищем кадр в trace.moe...",
+  "frameMatchSimilarity": "Совпадение: {percent}%",
+  "@frameMatchSimilarity": {
+    "placeholders": {
+      "percent": {
+        "type": "String"
+      }
+    }
+  },
+  "frameMatchEpisode": "Серия {episode} • {time}",
+  "@frameMatchEpisode": {
+    "placeholders": {
+      "episode": {
+        "type": "String"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "openCard": "Открыть карточку",
+  "noClipboardImage": "В буфере обмена нет изображения",
+  "ocrScreenTitle": "Импорт со скриншота",
+  "ocrPickScreenshot": "Выбрать скриншот списка",
+  "ocrPasteText": "Вставить текст списком",
+  "ocrRecognizing": "Распознаём текст (rus+eng)...",
+  "ocrPreviewHint": "Удалите лишние строки и исправьте опечатки перед поиском",
+  "ocrAddLineHint": "Добавить название вручную...",
+  "ocrFindAll": "Найти все",
+  "ocrSearchingProgress": "Поиск: {current} из {total}",
+  "@ocrSearchingProgress": {
+    "placeholders": {
+      "current": {
+        "type": "int"
+      },
+      "total": {
+        "type": "int"
+      }
+    }
+  },
+  "ocrApplySelected": "Добавить выбранные ({count})",
+  "@ocrApplySelected": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ocrNoMatches": "Совпадения не найдены",
+  "ocrSelectedCount": "Выбрано: {count}",
+  "@ocrSelectedCount": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "ocrClearNoise": "Очистить мусор",
+  "ocrAddedBatch": "Добавлено тайтлов: {count}",
+  "@ocrAddedBatch": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "playerDubs": "Озвучки",
+  "playerEpisodes": "Серии",
+  "playerEpisodeLabel": "Серия {episode}",
+  "@playerEpisodeLabel": {
+    "placeholders": {
+      "episode": {
+        "type": "int"
+      }
+    }
+  },
+  "playerQuality": "Качество",
+  "playerAutoNext": "Автопереключение",
+  "playerSkipOp": "Пропустить опенинг",
+  "playerSkipEd": "Пропустить эндинг",
+  "playerSkipManual": "+85 сек",
+  "playerNoKodikToken": "Токен Kodik не задан. Добавьте его в настройках или через --dart-define=KODIK_TOKEN=...",
+  "playerNoStreams": "Озвучки для этого тайтла пока не найдены.",
+  "playerOpenExternal": "Открыть во внешнем окне",
+  "playerWebFallbackHint": "Браузер ограничил прямой поток (CORS). Используйте встроенный фрейм, прокси Cloudflare Workers или откройте плеер отдельно.",
+  "playerLoadError": "Не удалось загрузить поток",
+  "settingsAccount": "Аккаунт",
+  "settingsGuestMode": "Гостевой режим (локальный кэш)",
+  "settingsSignInGoogle": "Войти через Google",
+  "settingsSignOut": "Выйти",
+  "settingsFirebaseNotConfigured": "Firebase не подключён — данные сохраняются локально. Инструкция в README.",
+  "settingsSyncNow": "Синхронизировать",
+  "settingsSynced": "Синхронизация завершена",
+  "settingsGeneral": "Основные",
+  "settingsLanguage": "Язык интерфейса",
+  "settingsLanguageRu": "Русский",
+  "settingsLanguageEn": "English",
+  "settingsAutoSkipOp": "Автопропуск опенинга",
+  "settingsAutoSkipOpDesc": "Автоматически пропускать опенинг при наличии данных AniSkip",
+  "settingsBackup": "Резервная копия",
+  "settingsExportJson": "Экспортировать JSON",
+  "settingsImportJson": "Импортировать JSON",
+  "settingsBackupExported": "Резервная копия готова",
+  "settingsBackupImported": "Импортировано записей: {count}",
+  "@settingsBackupImported": {
+    "placeholders": {
+      "count": {
+        "type": "int"
+      }
+    }
+  },
+  "settingsBackupInvalid": "Неверный формат файла резервной копии",
+  "settingsPasteJson": "Вставьте JSON резервной копии",
+  "settingsSources": "Источники видео и прокси",
+  "settingsKodikToken": "Токен Kodik API",
+  "settingsKodikTokenHint": "Вставьте токен или задайте KODIK_TOKEN при сборке",
+  "settingsKodikTokenActive": "Активен",
+  "settingsKodikTokenMissing": "Не задан",
+  "settingsProxyUrl": "URL прокси (Cloudflare Workers)",
+  "settingsProxyUrlHint": "https://your-worker.workers.dev",
+  "settingsAbout": "О приложении",
+  "settingsAboutDesc": "MiAni — личный клиент для просмотра аниме без рекламы, баннеров и комментариев.",
+  "lastWatchedInfo": "Серия {episode} • {time}",
+  "@lastWatchedInfo": {
+    "placeholders": {
+      "episode": {
+        "type": "int"
+      },
+      "time": {
+        "type": "String"
+      }
+    }
+  },
+  "franchiseEmpty": "Связанные тайтлы не найдены.",
+  "relatedSequel": "Продолжение",
+  "relatedPrequel": "Предыстория",
+  "relatedSideStory": "Ответвление",
+  "relatedSpinOff": "Спин-офф",
+  "relatedParent": "Основа",
+  "relatedSummary": "Рекап",
+  "relatedOther": "Связано"
+}
